@@ -1,0 +1,17 @@
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Infrastructure.deps.json
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Infrastructure.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Infrastructure.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Application.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Domain.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Application.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\bin\Debug\net10.0\RoktoSheba.Domain.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.csproj.AssemblyReference.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.AssemblyInfoInputs.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.AssemblyInfo.cs
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.csproj.CoreCompileInputs.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoShe.E8AB89F9.Up2Date
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\refint\RoktoSheba.Infrastructure.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\RoktoSheba.Infrastructure.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Infrastructure\obj\Debug\net10.0\ref\RoktoSheba.Infrastructure.dll

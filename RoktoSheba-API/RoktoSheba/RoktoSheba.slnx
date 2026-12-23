@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="API/RoktoSheba.API.csproj" />
+  <Project Path="Application/RoktoSheba.Application.csproj" />
+  <Project Path="Domain/RoktoSheba.Domain.csproj" />
+  <Project Path="Infrastructure/RoktoSheba.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\bin\Debug\net10.0\RoktoSheba.Application.deps.json
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\bin\Debug\net10.0\RoktoSheba.Application.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\bin\Debug\net10.0\RoktoSheba.Application.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\bin\Debug\net10.0\RoktoSheba.Domain.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\bin\Debug\net10.0\RoktoSheba.Domain.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.csproj.AssemblyReference.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.AssemblyInfoInputs.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.AssemblyInfo.cs
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.csproj.CoreCompileInputs.cache
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoShe.71CB2C7E.Up2Date
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\refint\RoktoSheba.Application.dll
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\RoktoSheba.Application.pdb
+D:\23-12-26\RoktoSheba-API (1)\RoktoSheba\Application\obj\Debug\net10.0\ref\RoktoSheba.Application.dll

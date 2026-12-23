@@ -1,0 +1,187 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C723036-A705-7EB1-8B71-E07CB324FF1B}|Application\\RoktoSheba.Application.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\application\\contracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C723036-A705-7EB1-8B71-E07CB324FF1B}|Application\\RoktoSheba.Application.csproj|solutionrelative:application\\contracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18E87DA5-E394-6F64-4475-BA95483C8DF1}|Domain\\RoktoSheba.Domain.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\domain\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18E87DA5-E394-6F64-4475-BA95483C8DF1}|Domain\\RoktoSheba.Domain.csproj|solutionrelative:domain\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3143FF06-6D93-F22D-D0B4-9B2469CB2CDD}|Infrastructure\\RoktoSheba.Infrastructure.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\infrastructure\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3143FF06-6D93-F22D-D0B4-9B2469CB2CDD}|Infrastructure\\RoktoSheba.Infrastructure.csproj|solutionrelative:infrastructure\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3143FF06-6D93-F22D-D0B4-9B2469CB2CDD}|Infrastructure\\RoktoSheba.Infrastructure.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\infrastructure\\roktosheba.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3143FF06-6D93-F22D-D0B4-9B2469CB2CDD}|Infrastructure\\RoktoSheba.Infrastructure.csproj|solutionrelative:infrastructure\\roktosheba.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18E87DA5-E394-6F64-4475-BA95483C8DF1}|Domain\\RoktoSheba.Domain.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\domain\\roktosheba.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{18E87DA5-E394-6F64-4475-BA95483C8DF1}|Domain\\RoktoSheba.Domain.csproj|solutionrelative:domain\\roktosheba.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C723036-A705-7EB1-8B71-E07CB324FF1B}|Application\\RoktoSheba.Application.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\application\\roktosheba.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C723036-A705-7EB1-8B71-E07CB324FF1B}|Application\\RoktoSheba.Application.csproj|solutionrelative:application\\roktosheba.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|d:\\23-12-26\\roktosheba-api (1)\\roktosheba\\api\\roktosheba.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5409E372-0BA0-C1C7-A4D6-0E0A3A9E43DB}|API\\RoktoSheba.API.csproj|solutionrelative:api\\roktosheba.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T06:14:19.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:46:33.595Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Contracts.cs",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Application\\Contracts.cs",
+              "RelativeDocumentMoniker": "Application\\Contracts.cs",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Application\\Contracts.cs",
+              "RelativeToolTip": "Application\\Contracts.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:24:11.439Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Domain\\Entities.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities.cs",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Domain\\Entities.cs",
+              "RelativeToolTip": "Domain\\Entities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:23:26.874Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Data.cs",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Infrastructure\\Data.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data.cs",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Infrastructure\\Data.cs",
+              "RelativeToolTip": "Infrastructure\\Data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T05:22:14.888Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoktoSheba.Infrastructure",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Infrastructure\\RoktoSheba.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\RoktoSheba.Infrastructure.csproj",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Infrastructure\\RoktoSheba.Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\RoktoSheba.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T05:18:26.489Z",
+              "OwnerCaption": "RoktoSheba.Infrastructure"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RoktoSheba.Domain",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Domain\\RoktoSheba.Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\RoktoSheba.Domain.csproj",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Domain\\RoktoSheba.Domain.csproj",
+              "RelativeToolTip": "Domain\\RoktoSheba.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T05:18:21.982Z",
+              "OwnerCaption": "RoktoSheba.Domain"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoktoSheba.Application",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Application\\RoktoSheba.Application.csproj",
+              "RelativeDocumentMoniker": "Application\\RoktoSheba.Application.csproj",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\Application\\RoktoSheba.Application.csproj",
+              "RelativeToolTip": "Application\\RoktoSheba.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T05:18:14.183Z",
+              "OwnerCaption": "RoktoSheba.Application"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoktoSheba.API",
+              "DocumentMoniker": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\RoktoSheba.API.csproj",
+              "RelativeDocumentMoniker": "API\\RoktoSheba.API.csproj",
+              "ToolTip": "D:\\23-12-26\\RoktoSheba-API (1)\\RoktoSheba\\API\\RoktoSheba.API.csproj",
+              "RelativeToolTip": "API\\RoktoSheba.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T05:18:04.036Z",
+              "OwnerCaption": "RoktoSheba.API"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
